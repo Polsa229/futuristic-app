@@ -1,4 +1,8 @@
-Pour ce challenge l'objectif c'est de faire une intégration complète de cette maquette. Responsive mobile, tablette et desktop.
+[![CI](https://github.com/Polsa229/futuristic-app/actions/workflows/ci.yml/badge.svg)](https://github.com/Polsa229/futuristic-app/actions/workflows/ci.yml)
+
+Pour ce challenge l'objectif c'est de faire une 
+
+intégration complète de cette maquette. Responsive mobile, tablette et desktop.
 
 ### `npm start`
 
